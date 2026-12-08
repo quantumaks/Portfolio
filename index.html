@@ -23,7 +23,9 @@
             <p class="overline">17 Y/O SOFTWARE ENGINEERING STUDENT</p>
             <h1 class="hero-title">Build <br> Automate <br> Learn</h1>
             <p class="hero-subtitle">
-                Hey, I'm Maks. I'm about to start university studying software engineering. I build things that matter and really want to contribute to open-source projects.
+                Hey, I'm Maks. I'm a first-year software engineering student currently learning C++.
+                I like messing with my home server and ESP32 boards until they do what I want.
+                I build things that (maybe) matter, and I'd love to gain skills to contribute to open-source projects.
             </p>
 
             <div class="hero-buttons">
@@ -50,26 +52,35 @@
                 <p><span class="prompt">$</span> whoami</p>
                 <p class="output">▶ Maks | Future Software Engineer</p>
                 <p><span class="prompt">$</span> cat current_focus.txt</p>
-                <p class="output success">▶ Implementing projects that make people's lifes easier</p>
+                <p class="output success">▶ Building things that make people's lives easier</p>
                 <p><span class="prompt">$</span> ls skills/</p>
-                <p class="output">▶ python/ html/ css/ js/</p>
+                <p class="output">▶ C++/ html/ css/ js/</p>
             </div>
         </div>
     </header>
 
     <section id="projects" class="section">
         <p class="overline">PROJECTS</p>
-        <h2 class="section-title">What I've Built</h2>
+        <h2 class="section-title">What I've Worked On</h2>
 
-        <div class="grid-2">
+        <div class="grid-projects">
             <div class="card highlight-card">
                 <div class="card-icon">👁️</div>
                 <h3>Telegram Spy Bot</h3>
                 <p>A Telegram bot that notifies you about deleted and edited messages, and saves one-time media. Built with Python.</p>
-                <p class="muted-text">Status: Private (currently my way to earn money)</p>
+                <p class="muted-text">🔴 Status: Currently offline</p>
                 <a href="https://t.me/spyrogazebot" target="_blank" class="card-link">Try it on Telegram →</a>
             </div>
+            <div class="card highlight-card">
+                <div class="card-icon">💻 📷</div>
+                <h3>Little macOS Continuity Camera fix</h3>
+                <p>A fix for a niche macOS Continuity Camera issue, discovered through reverse engineering with ChatGPT.</p>
+                <p class="muted-text">Learn more on GitHub</p>
+                <a href="https://github.com/quantumaks/macos-continuity-camera-fix" target="_blank" class="card-link">View on GitHub →</a>
+            </div>
 
+        </div>
+        <div class="grid-come">
             <div class="card">
                 <div class="card-icon">🚧</div>
                 <h3>More Coming Soon</h3>
@@ -82,21 +93,62 @@
         <p class="overline">STACK</p>
         <h2 class="section-title">What I Use</h2>
 
-        <div class="grid-3">
+        <div class="grid-stack">
             <div class="card">
-                <h3>Languages</h3>
-                <p>Unfortunately it's only Python for now. But I'm looking forward to learning something new!</p>
-            </div>
+                <i data-lucide="code-xml" class="stack-icon"></i>
+                <h3>Programming</h3>
 
-            <div class="card">
-                <h3>AI Tools</h3>
-                <p>Of course I use AI! Who am I to not use it? My stack: <strong>Gemini Pro</strong> and <strong>Claude Code</strong>.</p>
-            </div>
+                <p>Currently learning C++ through university
+                    assignments and personal projects. Looking
+                    forward to exploring other languages.</p>
 
+                <div class="tags">
+                    <span class="tag">C++</span>
+                    <span class="tag">Git</span>
+                    <span class="tag">Zed</span>
+                </div>
+            </div>
             <div class="card">
+                <i data-lucide="server" class="stack-icon"></i>
                 <h3>Infrastructure</h3>
-                <p>Experienced with Linux environments and deploying containerized applications via Docker. Additionally, I have foundational knowledge in electronics and flashing microcontrollers (like ESP or Beken) for automation projects.</p>
+
+                <p>Running my own home lab, experimenting with virtualization,
+                    self-hosted services and networking.</p>
+
+                <div class="tags">
+                    <span class="tag">Linux</span>
+                    <span class="tag">Proxmox</span>
+                    <span class="tag">Docker</span>
+                    <span class="tag">OpenWrt</span>
+                    <span class="tag">WireGuard</span>
+                </div>
             </div>
+            <div class="card">
+                <i data-lucide="cpu" class="stack-icon"></i>
+                <h3>Embedded & IoT</h3>
+
+                <p>Learning how hardware and software work together
+                    by experimenting with microcontrollers, electronics and home automation.</p>
+
+                <div class="tags">
+                    <span class="tag">ESP32</span>
+                    <span class="tag">PlatformIO</span>
+                    <span class="tag">Home Assistant</span>
+                </div>
+            </div>
+            <div class="card">
+                <i data-lucide="brain-circuit" class="stack-icon"></i>
+                <h3>AI Tools</h3>
+
+                <p>Using AI as a learning companion, research assistant and debugging tool.
+                    Trying to understand things rather than just copy solutions.</p>
+
+                <div class="tags">
+                    <span class="tag">ChatGPT</span>
+                    <span class="tag">Claude</span>
+                </div>
+            </div>
+
         </div>
     </section>
 
@@ -104,6 +156,7 @@
         <p>© 2026 Maks | quantumaks</p>
     </footer>
 
+    <script src="https://unpkg.com/lucide@latest"></script>
     <script src="script.js"></script>
 </body>
 </html>

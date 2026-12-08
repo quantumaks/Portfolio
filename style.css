@@ -228,16 +228,25 @@ body {
     letter-spacing: -1px;
 }
 
-.grid-2 {
+.grid-projects, .grid-stack {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(2, 1fr);
     gap: 24px;
 }
 
-.grid-3 {
+.grid-come {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 24px;
+    padding-top: 20px;
+}
+
+.grid-stack .card {
+    display: flex;
+    flex-direction: column;
+}
+
+.grid-stack .tags {
+    margin-top: auto;
+    padding-top: 7px;
 }
 
 .card {
@@ -297,6 +306,29 @@ body {
     margin: 0 auto;
 }
 
+.stack-icon {
+    width: 32px;
+    height: 32px;
+    color: #00cce6;
+    stroke-width: 1.8;
+    margin-bottom: 16px;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 20px;
+}
+
+.tag {
+    background: #23252f;
+    color: #c5c5d0;
+    padding: 4px 10px;
+    border-radius: 11px;
+    font-size: 13px;
+}
+
 /* Footer */
 footer {
     width: 100%;
@@ -314,7 +346,7 @@ footer {
         flex-direction: column;
         padding: 60px 20px;
     }
-    .grid-2, .grid-3 {
+    .grid-projects, .grid-come, .grid-stack {
         grid-template-columns: 1fr;
     }
     .hero-title {

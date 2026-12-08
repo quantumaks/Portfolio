@@ -1,4 +1,5 @@
 document.addEventListener('DOMContentLoaded', () => {
+    lucide.createIcons();
     const skillItems = document.querySelectorAll('.skill-category li');
 
     skillItems.forEach((skill, index) => {
